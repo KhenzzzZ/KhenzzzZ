@@ -1,3 +1,5 @@
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/4e644aa9-91bb-4f60-a8cc-b63055b4539e" />
+
 # Hi, I'm Kenneth P Salud! 👋
 
 ### BS Information Technology Student | Aspiring Developer
