@@ -1,10 +1,10 @@
-# Hi, I'm Juan Dela Cruz! 👋
+# Hi, I'm Kenneth P Salud! 👋
 
 ### BS Information Technology Student | Aspiring Developer
 
 ## 👨‍💻 About Me
 
-I am Juan Dela Cruz, an Information Technology student with a passion for coding and database management. I enjoy solving complex problems, learning new technologies, and creating effective solutions. My journey in technology began when I pursued a Bachelor of Science in Information Technology at New Era University.
+I am Kenneth P Salud, an Information Technology student with a passion for coding and database management. I enjoy solving complex problems, learning new technologies, and creating effective solutions. My journey in technology began when I pursued a Bachelor of Science in Information Technology at New Era University.
 
 ## 🎓 Education
 
@@ -36,8 +36,8 @@ New Era University
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** [LinkedIn Profile](YOUR-LINKEDIN-PROFILE-LINK)
-- **Email:** [juandelacruz@gmail.com](mailto:juandelacruz@gmail.com)
+- **Facebook:** [Kenneth P Salud](https://www.facebook.com/ken.prieto.2025)
+- **Email:** [saludken74@gmail.com](mailto:saludken74@gmail.com)
 
 ---
 
